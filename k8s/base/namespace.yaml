@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: mesh-argo
+  labels:
+    istio-injection: enabled
+

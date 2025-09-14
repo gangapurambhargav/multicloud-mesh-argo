@@ -1,0 +1,16 @@
+apiVersion: networking.istio.io/v1beta1
+kind: VirtualService
+metadata:
+  name: app
+  namespace: mesh-argo
+spec:
+  hosts:
+    - "*"
+  gateways:
+    - mesh
+  http:
+    - route:
+        - destination:
+            host: app.mesh-argo.svc.cluster.local
+            subset: v1
+
